@@ -77,9 +77,6 @@ Without a centralized dashboard, managers cannot quickly answer: *Which regions 
 - Create automated data refresh using Power Query
 - Export dashboard summary to PDF for executive reporting
 
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ## 👤 Author
 
